@@ -8,7 +8,7 @@ require (
 	github.com/cenkalti/backoff/v5 v5.0.3
 	github.com/charmbracelet/bubbles v0.21.0
 	github.com/charmbracelet/bubbletea v1.3.10
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/dgraph-io/badger v1.6.2
 	github.com/dustin/go-humanize v1.1.0
 	github.com/fil-forge/indexing-service v1.13.5-0.20260619142411-efe3f5fab717
